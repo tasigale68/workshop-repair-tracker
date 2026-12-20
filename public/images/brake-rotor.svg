@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Brake rotor inspection photo: scored disc and worn pad">
+  <title>Brake rotor inspection photo: scored disc and worn pad</title>
+  <defs>
+  <radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></radialGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f2937"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+  <marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0L12 6L0 12z" fill="#ef4444"/></marker>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-opacity=".55"/></filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0"/></filter>
+  
+  <radialGradient id="rotor" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#cbd5e1"/><stop offset=".55" stop-color="#8b95a5"/><stop offset="1" stop-color="#4a5361"/></radialGradient>
+  <radialGradient id="rotorEdge" cx="50%" cy="50%" r="50%"><stop offset=".9" stop-color="#3a2a1d"/><stop offset="1" stop-color="#6b4226"/></radialGradient>
+  <radialGradient id="hat" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#586273"/><stop offset="1" stop-color="#232a35"/></radialGradient>
+</defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <rect width="800" height="600" fill="#0f172a" opacity=".5"/>
+  <g filter="url(#shadow)">
+    <circle cx="400" cy="320" r="196" fill="url(#rotorEdge)"/>
+    <circle cx="400" cy="320" r="190" fill="url(#rotor)" stroke="#3b4350" stroke-width="2"/>
+    <circle cx="400" cy="320" r="104" fill="none" stroke="#d7dde5" stroke-opacity="0.75" stroke-width="1.8"/><circle cx="400" cy="320" r="108.5" fill="none" stroke="#2b2f36" stroke-opacity="0.84" stroke-width="3.0"/><circle cx="400" cy="320" r="113" fill="none" stroke="#d7dde5" stroke-opacity="0.31" stroke-width="1.8"/><circle cx="400" cy="320" r="117.5" fill="none" stroke="#2b2f36" stroke-opacity="0.41" stroke-width="3.0"/><circle cx="400" cy="320" r="122" fill="none" stroke="#d7dde5" stroke-opacity="0.50" stroke-width="1.8"/><circle cx="400" cy="320" r="126.5" fill="none" stroke="#2b2f36" stroke-opacity="0.59" stroke-width="3.0"/><circle cx="400" cy="320" r="131" fill="none" stroke="#d7dde5" stroke-opacity="0.69" stroke-width="1.8"/><circle cx="400" cy="320" r="135.5" fill="none" stroke="#2b2f36" stroke-opacity="0.78" stroke-width="3.0"/><circle cx="400" cy="320" r="140" fill="none" stroke="#d7dde5" stroke-opacity="0.25" stroke-width="1.8"/><circle cx="400" cy="320" r="144.5" fill="none" stroke="#2b2f36" stroke-opacity="0.34" stroke-width="3.0"/><circle cx="400" cy="320" r="149" fill="none" stroke="#d7dde5" stroke-opacity="0.44" stroke-width="1.8"/><circle cx="400" cy="320" r="153.5" fill="none" stroke="#2b2f36" stroke-opacity="0.53" stroke-width="3.0"/><circle cx="400" cy="320" r="158" fill="none" stroke="#d7dde5" stroke-opacity="0.63" stroke-width="1.8"/><circle cx="400" cy="320" r="162.5" fill="none" stroke="#2b2f36" stroke-opacity="0.72" stroke-width="3.0"/><circle cx="400" cy="320" r="167" fill="none" stroke="#d7dde5" stroke-opacity="0.81" stroke-width="1.8"/><circle cx="400" cy="320" r="171.5" fill="none" stroke="#2b2f36" stroke-opacity="0.28" stroke-width="3.0"/><circle cx="400" cy="320" r="176" fill="none" stroke="#d7dde5" stroke-opacity="0.38" stroke-width="1.8"/><circle cx="400" cy="320" r="180.5" fill="none" stroke="#2b2f36" stroke-opacity="0.47" stroke-width="3.0"/>
+    <circle cx="400" cy="320" r="187" fill="none" stroke="#7c4a2a" stroke-width="6" stroke-opacity=".75"/>
+    <circle cx="400" cy="320" r="100" fill="url(#hat)" stroke="#1f2430" stroke-width="3"/>
+    <circle cx="400" cy="320" r="72" fill="#1b2029" stroke="#4b5563" stroke-width="2"/>
+    <circle cx="400.0" cy="274.0" r="9" fill="#10141a" stroke="#6b7280" stroke-width="2"/><circle cx="443.7" cy="305.8" r="9" fill="#10141a" stroke="#6b7280" stroke-width="2"/><circle cx="427.0" cy="357.2" r="9" fill="#10141a" stroke="#6b7280" stroke-width="2"/><circle cx="373.0" cy="357.2" r="9" fill="#10141a" stroke="#6b7280" stroke-width="2"/><circle cx="356.3" cy="305.8" r="9" fill="#10141a" stroke="#6b7280" stroke-width="2"/>
+    <circle cx="400" cy="320" r="22" fill="#0b0f14" stroke="#6b7280" stroke-width="2"/>
+  </g>
+  <!-- caliper + pad (top right) -->
+  <g filter="url(#shadow)">
+    <path d="M520 118 Q610 122 660 188 L628 214 Q588 168 508 166 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="3"/>
+    <path d="M520 118 Q610 122 660 188" fill="none" stroke="#f87171" stroke-opacity=".6" stroke-width="3"/>
+    <path d="M492 150 Q560 146 596 186 L586 196 Q556 166 492 168 Z" fill="#475569"/>
+    <path d="M488 170 Q548 168 584 200 L580 206 Q548 180 488 180 Z" fill="#6b4f2d"/>
+  </g>
+  <text x="640" y="150" font-family="'Courier New',monospace" font-size="15" font-weight="700" fill="#fca5a5">PAD: 2mm</text>
+  
+  <g>
+    <line x1="250" y1="130" x2="330" y2="210" stroke="#ef4444" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+    <g font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="19">
+      <rect x="110" y="96" width="146.8" height="34" rx="6" fill="#ef4444"/>
+      <text x="120" y="118" fill="#fff" text-anchor="start">Deep scoring</text>
+    </g>
+  </g>
+  
+  <g>
+    <line x1="690" y1="330" x2="592" y2="408" stroke="#ef4444" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+    <g font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="19">
+      <rect x="348.79999999999995" y="448" width="261.20000000000005" height="34" rx="6" fill="#ef4444"/>
+      <text x="600" y="470" fill="#fff" text-anchor="end">Lipped edge · rust ring</text>
+    </g>
+  </g>
+  
+  <g>
+    <line x1="708" y1="232" x2="618" y2="196" stroke="#ef4444" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+    <g font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="19">
+      <rect x="571.2" y="254" width="198.8" height="34" rx="6" fill="#ef4444"/>
+      <text x="760" y="276" fill="#fff" text-anchor="end">Pad 2mm (min 3mm)</text>
+    </g>
+  </g>
+  <rect width="800" height="600" filter="url(#grain)"/>
+  
+  <rect width="800" height="600" fill="url(#vig)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3">
+    <path d="M24 70V24h46M776 70V24h-46M24 530v46h46M776 530v46h-46"/>
+  </g>
+  <g stroke="#fff" stroke-opacity=".35" stroke-width="1.5"><path d="M400 292v16M392 300h16"/></g>
+  <rect x="24" y="24" width="760" height="0" fill="none"/>
+  <g font-family="'Courier New',monospace" font-weight="700" fill="#fff">
+    <circle cx="48" cy="48" r="7" fill="#ef4444"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <text x="64" y="54" font-size="17">REC · INSPECTION CAM 02</text>
+    <text x="776" y="54" font-size="17" text-anchor="end">21-12-2026 08:12 AEST</text>
+    <text x="48" y="566" font-size="16" fill-opacity=".9">BAY 1 · 842-KLM · FRONT LEFT</text>
+    <text x="776" y="566" font-size="16" text-anchor="end" fill-opacity=".9">IMG_0412 · 4K · ISO 800</text>
+  </g>
+</svg>
