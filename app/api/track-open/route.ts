@@ -24,6 +24,8 @@ export async function POST(req: Request) {
     source: "client",
     test: body.test === true,
   });
+  // Bots that run JS are already recorded once by proxy.ts on the page request.
+  if (row.is_bot) return json({ ok: true, skipped: 'bot' });
   const ok = await insertOpen(row);
   return json({ ok }, ok ? 200 : 202);
 }
